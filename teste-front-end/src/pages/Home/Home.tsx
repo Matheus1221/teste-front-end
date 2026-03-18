@@ -15,7 +15,7 @@ import { ProductModal } from "../../components/ProductModal/ProductModal";
 import { PartnerSection } from "../../components/PartnerSection/PartnerSection";
 
 export function Home() {
-  const [products, setProducts] = useState<Product[]>([]);
+  const [products, setProducts] = useState<Product[]>([]);  // implementar useQuery.
   const [selected, setSelected] = useState<Product | null>(null);
   const [loading, setLoading] = useState(true);
   const [error, setError] = useState<string | null>(null);
